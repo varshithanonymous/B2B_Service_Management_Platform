@@ -1,0 +1,31 @@
+'use client';
+
+import Navbar from '../../components/Navbar';
+
+export default function AboutUs() {
+  return (
+    <>
+      <Navbar />
+      <main style={{
+        padding: '20px',
+        textAlign: 'center',
+        animation: 'fadeIn 1s ease-in-out',
+      }}>
+        <h1 style={{
+          color: '#0047AB',
+          textShadow: '0 0 10px #0047AB',
+          fontSize: '2.5em',
+        }}>
+          About Us
+        </h1>
+        <p style={{
+          color: '#FFD700',
+          margin: '20px 0',
+          fontSize: '1.2em',
+        }}>
+          We are a cutting-edge B2B platform focused on managing services efficiently and transforming them into impactful projects.
+        </p>
+      </main>
+    </>
+  );
+}

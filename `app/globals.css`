@@ -1,0 +1,24 @@
+export default function GlobalStyles() {
+  return (
+    <style jsx global>{`
+      @keyframes glow {
+        0% { box-shadow: 0 0 5px #0047AB; }
+        50% { box-shadow: 0 0 20px #FFD700; }
+        100% { box-shadow: 0 0 5px #0047AB; }
+      }
+
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+
+      body {
+        animation: fadeIn 1s ease-in-out;
+      }
+
+      a:hover {
+        animation: glow 1s infinite alternate;
+      }
+    `}</style>
+  );
+}

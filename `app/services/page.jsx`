@@ -1,0 +1,49 @@
+'use client';
+
+import Navbar from '../../components/Navbar';
+
+export default function Services() {
+  const services = [
+    'Custom Software Development',
+    'Cloud Integration',
+    'Data Analytics Services',
+    'Project Management Solutions',
+  ];
+
+  return (
+    <>
+      <Navbar />
+      <main style={{
+        padding: '20px',
+        textAlign: 'center',
+        animation: 'fadeIn 1s ease-in-out',
+      }}>
+        <h1 style={{
+          color: '#0047AB',
+          textShadow: '0 0 10px #0047AB',
+          fontSize: '2.5em',
+        }}>
+          Our Services
+        </h1>
+        <div style={{
+          display: 'flex',
+          justifyContent: 'center',
+          gap: '20px',
+          flexWrap: 'wrap',
+        }}>
+          {services.map((service, index) => (
+            <div key={index} style={{
+              backgroundColor: '#1a1a2e',
+              padding: '20px',
+              borderRadius: '8px',
+              boxShadow: '0 0 10px #0047AB',
+              color: '#FFD700',
+            }}>
+              {service}
+            </div>
+          ))}
+        </div>
+      </main>
+    </>
+  );
+}

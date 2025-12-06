@@ -1,0 +1,60 @@
+'use client';
+
+import Navbar from '../components/Navbar';
+
+export default function Home() {
+  const insights = [
+    'Design must be optimized for search visibility.',
+    'Infinitely flexible, trackable, and available 24/7.',
+    'A successful B2B website needs valuable content.',
+  ];
+
+  return (
+    <>
+      <Navbar />
+      <main style={{
+        padding: '20px',
+        textAlign: 'center',
+        animation: 'fadeIn 1s ease-in-out',
+      }}>
+        <h1 style={{
+          color: '#0047AB',
+          textShadow: '0 0 10px #0047AB',
+          fontSize: '3em',
+        }}>
+          B2B Service Management Platform
+        </h1>
+        <p style={{
+          color: '#FFD700',
+          margin: '20px 0',
+          fontSize: '1.2em',
+        }}>
+          Revolutionizing service management for businesses.
+        </p>
+        <div style={{
+          display: 'flex',
+          justifyContent: 'center',
+          gap: '20px',
+          flexWrap: 'wrap',
+        }}>
+          {insights.map((insight, index) => (
+            <div key={index} style={{
+              backgroundColor: '#1a1a2e',
+              padding: '20px',
+              borderRadius: '8px',
+              boxShadow: '0 0 10px #0047AB',
+            }}>
+              <p style={{
+                margin: 0,
+                color: '#FFD700',
+                fontSize: '1.1em',
+              }}>
+                {insight}
+              </p>
+            </div>
+          ))}
+        </div>
+      </main>
+    </>
+  );
+}
